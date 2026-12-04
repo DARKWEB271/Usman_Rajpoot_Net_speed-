@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>USMAN RAJPOOT - INTERNET SPEED TEST</title>
+    <title>GURU 410 - INTERNET SPEED TEST</title>
     <style>
         * {
             margin: 0;
@@ -87,7 +87,7 @@
             text-align: center;
         }
 
-        /* UR Monogram Neon Logo */
+        /* GURU Monogram Neon Logo */
         .logo-container {
             margin: 0 auto 10px;
             width: 75px;
@@ -254,6 +254,25 @@
             .logo-container { width: 65px; height: 65px; }
             .logo-text { font-size: 1.5rem; }
         }
+
+        /* ===== GURU 410 ROYAL VIP GOLD THEME ===== */
+        body { background: radial-gradient(ellipse at top, #1a0b2e 0%, #05010d 60%, #000 100%); }
+        .cyber-grid { background-image: linear-gradient(to right, rgba(255,200,60,0.10) 1px, transparent 1px), linear-gradient(to bottom, rgba(170,60,255,0.10) 1px, transparent 1px); }
+        .orb-1 { background: #ffb800; }
+        .orb-2 { background: #9d00ff; }
+        .orb-3 { position: fixed; top: 45%; left: 50%; width: 260px; height: 260px; background: #ff2d75; border-radius: 50%; filter: blur(110px); opacity: .35; z-index: 1; pointer-events: none; animation: floatOrb 11s ease-in-out infinite alternate; }
+        .logo-container { width: 95px; height: 95px; border: 3px solid #ffd700; background: radial-gradient(circle, #2a1240 0%, #0a0414 100%); box-shadow: 0 0 25px rgba(255,215,0,.8), 0 0 60px rgba(157,0,255,.5), inset 0 0 20px rgba(255,184,0,.5); }
+        .logo-text { font-size: 1.45rem; letter-spacing: 1px; background: linear-gradient(135deg, #fff6c2, #ffd700, #ff9d00, #ffd700); -webkit-background-clip: text; background-clip: text; filter: drop-shadow(0 0 8px rgba(255,215,0,.9)); }
+        .vip-badge { background: linear-gradient(90deg, rgba(255,215,0,.2), rgba(157,0,255,.25)); border: 1px solid #ffd700; color: #ffd700; box-shadow: 0 0 22px rgba(255,215,0,.55); text-shadow: 0 0 8px rgba(255,215,0,.8); }
+        h1.vip-title { font-size: 3.2rem; letter-spacing: 6px; background: linear-gradient(90deg, #ffd700, #ff9d00, #ff2d75, #b44cff, #00e5ff, #ffd700); background-size: 300% 300%; -webkit-background-clip: text; background-clip: text; filter: drop-shadow(0 0 18px rgba(255,215,0,.7)) drop-shadow(0 0 35px rgba(180,76,255,.5)); }
+        .subtitle { color: #ffd700; text-shadow: 0 0 12px rgba(255,215,0,.7); letter-spacing: 5px; }
+        .test-box { box-shadow: 0 0 45px rgba(255,215,0,.35), 0 0 80px rgba(157,0,255,.3), inset 0 0 25px rgba(255,45,117,.2); }
+        .test-box::before { background: linear-gradient(45deg, #ffd700, #ff2d75, #9d00ff, #00e5ff, #ffd700); background-size: 400% 400%; }
+        .btn { border-color: rgba(255,215,0,.7); box-shadow: 0 0 15px rgba(255,215,0,.3); background: linear-gradient(135deg, rgba(30,12,50,.95), rgba(10,4,20,.95)); }
+        .btn:hover { background: linear-gradient(135deg, #ffd700, #ff9d00); color: #000; box-shadow: 0 0 30px #ffd700; }
+        .btn-pink { border-color: rgba(180,76,255,.8); box-shadow: 0 0 15px rgba(180,76,255,.35); }
+        .btn-pink:hover { background: linear-gradient(135deg, #b44cff, #ff2d75); color: #fff; box-shadow: 0 0 30px #b44cff; }
+        @media (max-width: 480px) { h1.vip-title { font-size: 2.1rem; letter-spacing: 4px; } .logo-container { width: 80px; height: 80px; } .logo-text { font-size: 1.2rem; } }
     </style>
 </head>
 <body>
@@ -270,15 +289,16 @@
     <div class="cyber-grid"></div>
     <div class="orb orb-1"></div>
     <div class="orb orb-2"></div>
+    <div class="orb-3"></div>
 
     <div class="container">
-        <!-- UR Cyber Monogram Logo -->
+        <!-- GURU Cyber Monogram Logo -->
         <div class="logo-container">
-            <span class="logo-text">UR</span>
+            <span class="logo-text">GURU</span>
         </div>
 
-        <div class="vip-badge">★ ULTRA VIP EDITION ★</div>
-        <h1 class="vip-title">USMAN RAJPOOT</h1>
+        <div class="vip-badge">★ GURU 410 BRAND  ★</div>
+        <h1 class="vip-title">GURU 410</h1>
         <p class="subtitle">INTERNET SPEED TEST</p>
 
         <div class="test-box">
@@ -291,7 +311,7 @@
 
         <div class="controls">
             <button class="btn" onclick="reloadTest()">⚡ RESTART TEST</button>
-            <button class="btn btn-pink" onclick="toggleFullScreen()">ENJOY FREE</button>
+            <button class="btn btn-pink" onclick="toggleFullScreen()">FULL SECREEN</button>
             <button class="btn" id="musicBtn" onclick="toggleAudio()">🎵 MUSIC: OFF</button>
         </div>
     </div>
